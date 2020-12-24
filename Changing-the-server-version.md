@@ -8,7 +8,7 @@
 4. Select the "Download Server Jar" option!
 5. Rename the file to server.jar!
 # Changing the version in MCHostUtility
-1. Right click on the app!
+1. Right click on the app's shortcut!
 2. Select open file location!
 3. Go inside app-*/resources/app/src/server!
 4. Delete the old server.jar inside this folder!
